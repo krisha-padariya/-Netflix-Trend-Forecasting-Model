@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+work/upload.csv
+data/netflix_titles.csv
+outputs/*.csv
+outputs/*.png
+.streamlit/
